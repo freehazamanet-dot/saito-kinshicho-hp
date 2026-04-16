@@ -1,0 +1,280 @@
+/* ============================================
+   さいとう歯科 錦糸町HP - 共通スタイル
+   ============================================ */
+
+/* ---------- Reset & Base ---------- */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;line-height:1.85;color:#333;background:#fff;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+
+/* ---------- Variables ---------- */
+:root{
+  --navy:#1a3350;
+  --navy-light:#264a73;
+  --gold:#b89b5e;
+  --gold-light:#d4bc82;
+  --accent:#2e86ab;
+  --bg-cream:#faf8f5;
+  --bg-gray:#f5f5f5;
+  --text:#333;
+  --text-light:#666;
+  --white:#fff;
+  --border:#e0ddd8;
+  --radius:8px;
+  --shadow:0 2px 16px rgba(0,0,0,.06);
+  --max-w:1100px;
+}
+
+/* ---------- Utility ---------- */
+.container{max-width:var(--max-w);margin:0 auto;padding:0 20px}
+.section{padding:80px 0}
+.section--cream{background:var(--bg-cream)}
+.section--gray{background:var(--bg-gray)}
+.section--navy{background:var(--navy);color:var(--white)}
+.text-center{text-align:center}
+.text-gold{color:var(--gold)}
+.mt-0{margin-top:0}
+
+/* ---------- Typography ---------- */
+.section-label{display:inline-block;font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.section-title{font-size:28px;font-weight:800;line-height:1.5;margin-bottom:16px;color:var(--navy)}
+.section-title--white{color:var(--white)}
+.section-sub{font-size:15px;color:var(--text-light);max-width:700px;margin:0 auto 40px;line-height:1.9}
+.page-hero{background:var(--navy);color:var(--white);padding:60px 0 50px;text-align:center}
+.page-hero .section-label{color:var(--gold-light)}
+.page-hero .section-title{color:var(--white);font-size:32px;margin-bottom:12px}
+.page-hero .section-sub{color:rgba(255,255,255,.75)}
+
+h2{font-size:24px;font-weight:800;line-height:1.5;color:var(--navy);margin-bottom:16px}
+h3{font-size:20px;font-weight:700;line-height:1.5;color:var(--navy);margin-bottom:12px}
+h4{font-size:17px;font-weight:700;line-height:1.5;color:var(--navy);margin-bottom:8px}
+p{margin-bottom:16px}
+p:last-child{margin-bottom:0}
+
+/* ---------- Header ---------- */
+.header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.header-inner{display:flex;align-items:center;justify-content:space-between;max-width:var(--max-w);margin:0 auto;padding:0 20px;height:70px}
+.header-logo{font-size:18px;font-weight:800;color:var(--navy);letter-spacing:1px}
+.header-logo small{display:block;font-size:10px;font-weight:400;color:var(--text-light);letter-spacing:.5px}
+.header-info{display:flex;align-items:center;gap:20px;font-size:13px;color:var(--text-light)}
+.header-tel{font-size:18px;font-weight:700;color:var(--navy);letter-spacing:1px}
+.header-btn{display:inline-flex;align-items:center;gap:6px;background:var(--gold);color:var(--white);font-size:13px;font-weight:700;padding:10px 20px;border-radius:var(--radius);transition:background .3s}
+.header-btn:hover{background:var(--gold-light)}
+
+/* Nav */
+.nav{background:var(--navy)}
+.nav-inner{display:flex;flex-wrap:wrap;justify-content:center;gap:0;max-width:var(--max-w);margin:0 auto}
+.nav a{display:block;padding:12px 18px;font-size:13px;font-weight:500;color:rgba(255,255,255,.8);transition:color .3s,background .3s;letter-spacing:.5px}
+.nav a:hover,.nav a.active{color:var(--white);background:rgba(255,255,255,.1)}
+
+/* Mobile Nav */
+.mobile-menu-btn{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.mobile-menu-btn span{display:block;width:24px;height:2px;background:var(--navy);margin:5px 0;transition:.3s}
+
+/* ---------- Hero (Top) ---------- */
+.hero{position:relative;background:var(--navy);color:var(--white);padding:100px 0 80px;text-align:center;overflow:hidden}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(135deg,rgba(26,51,80,.95),rgba(38,74,115,.85));z-index:1}
+.hero .container{position:relative;z-index:2}
+.hero-badge{display:inline-block;background:var(--gold);color:var(--white);font-size:14px;font-weight:700;padding:8px 24px;border-radius:30px;margin-bottom:24px;letter-spacing:2px}
+.hero h1{font-size:36px;font-weight:800;line-height:1.5;margin-bottom:20px}
+.hero h1 span{color:var(--gold-light)}
+.hero-sub{font-size:16px;color:rgba(255,255,255,.8);max-width:600px;margin:0 auto 32px;line-height:1.9}
+.hero-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-links a{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:var(--white);padding:12px 24px;border-radius:var(--radius);font-size:14px;font-weight:600;transition:.3s}
+.hero-links a:hover{background:var(--gold);border-color:var(--gold)}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:700;padding:14px 32px;border-radius:var(--radius);border:none;cursor:pointer;transition:.3s;text-align:center}
+.btn--gold{background:var(--gold);color:var(--white)}
+.btn--gold:hover{background:var(--gold-light)}
+.btn--navy{background:var(--navy);color:var(--white)}
+.btn--navy:hover{background:var(--navy-light)}
+.btn--outline{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+.btn--outline:hover{background:var(--navy);color:var(--white)}
+.btn--white{background:var(--white);color:var(--navy)}
+.btn--white:hover{background:var(--bg-cream)}
+.btn--lg{font-size:17px;padding:18px 40px}
+.btn--block{display:flex;width:100%}
+
+/* ---------- Cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card-grid--3{grid-template-columns:repeat(3,1fr)}
+.card-grid--2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 30px rgba(0,0,0,.1)}
+.card-img{width:100%;height:200px;background:var(--bg-gray);display:flex;align-items:center;justify-content:center;color:var(--text-light);font-size:14px}
+.card-body{padding:24px}
+.card-body h3{font-size:18px;margin-bottom:8px}
+.card-body p{font-size:14px;color:var(--text-light)}
+.card-link{display:inline-flex;align-items:center;gap:4px;color:var(--gold);font-size:14px;font-weight:600;margin-top:12px}
+.card-link:hover{color:var(--gold-light)}
+
+/* ---------- Feature Box ---------- */
+.feature-box{display:flex;gap:40px;align-items:flex-start;margin-bottom:48px}
+.feature-box:last-child{margin-bottom:0}
+.feature-box--reverse{flex-direction:row-reverse}
+.feature-img{flex:0 0 320px;height:240px;background:var(--bg-gray);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;color:var(--text-light);font-size:14px}
+.feature-content{flex:1}
+.feature-num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:var(--gold);color:var(--white);font-size:14px;font-weight:800;border-radius:50%;margin-bottom:12px}
+
+/* ---------- Info Boxes ---------- */
+.info-box{background:var(--bg-cream);border-left:4px solid var(--gold);padding:20px 24px;border-radius:0 var(--radius) var(--radius) 0;margin:24px 0}
+.info-box h4{color:var(--navy);margin-bottom:6px}
+.info-box p{font-size:14px;color:var(--text-light);margin-bottom:0}
+.info-box--navy{background:rgba(26,51,80,.05);border-left-color:var(--navy)}
+
+/* ---------- Check List ---------- */
+.check-list{margin:16px 0}
+.check-list li{position:relative;padding-left:28px;margin-bottom:10px;font-size:15px;line-height:1.7}
+.check-list li::before{content:'';position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:50%;background:var(--gold);opacity:.15}
+.check-list li::after{content:'';position:absolute;left:5px;top:10px;width:8px;height:5px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+
+/* ---------- Number List ---------- */
+.num-list{counter-reset:num}
+.num-list li{position:relative;padding-left:40px;margin-bottom:16px;font-size:15px;line-height:1.7;counter-increment:num}
+.num-list li::before{content:counter(num);position:absolute;left:0;top:2px;width:28px;height:28px;background:var(--navy);color:var(--white);font-size:13px;font-weight:700;border-radius:50%;display:flex;align-items:center;justify-content:center}
+
+/* ---------- Table ---------- */
+.table-wrap{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse}
+table th,table td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--border);font-size:14px}
+table th{background:var(--navy);color:var(--white);font-weight:600;white-space:nowrap}
+table tr:nth-child(even){background:var(--bg-cream)}
+table tr:hover{background:rgba(184,155,94,.08)}
+
+/* ---------- FAQ ---------- */
+.faq-item{border-bottom:1px solid var(--border);padding:24px 0}
+.faq-q{font-size:16px;font-weight:700;color:var(--navy);padding-left:32px;position:relative;margin-bottom:12px}
+.faq-q::before{content:'Q';position:absolute;left:0;top:0;width:24px;height:24px;background:var(--gold);color:var(--white);font-size:13px;font-weight:800;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.faq-a{font-size:15px;color:var(--text-light);padding-left:32px;position:relative;line-height:1.8}
+.faq-a::before{content:'A';position:absolute;left:0;top:0;width:24px;height:24px;background:var(--navy);color:var(--white);font-size:13px;font-weight:800;border-radius:50%;display:flex;align-items:center;justify-content:center}
+
+/* ---------- CTA ---------- */
+.cta{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);color:var(--white);padding:60px 0;text-align:center}
+.cta h2{color:var(--white);margin-bottom:12px}
+.cta p{color:rgba(255,255,255,.8);margin-bottom:24px}
+.cta-sub{font-size:14px;color:rgba(255,255,255,.6);margin-top:16px}
+.cta-buttons{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+
+/* ---------- Hours Table ---------- */
+.hours-table{width:100%;border-collapse:collapse;text-align:center;margin:24px 0}
+.hours-table th,.hours-table td{padding:12px 8px;border:1px solid var(--border);font-size:14px}
+.hours-table th{background:var(--navy);color:var(--white)}
+.hours-table .closed{color:#c00;font-weight:700}
+
+/* ---------- Staff ---------- */
+.staff-card{display:flex;gap:32px;align-items:flex-start;margin-bottom:40px;padding:32px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow)}
+.staff-photo{flex:0 0 200px;height:240px;background:var(--bg-gray);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;color:var(--text-light);font-size:14px}
+.staff-info{flex:1}
+.staff-info h3{font-size:22px;margin-bottom:4px}
+.staff-info .role{font-size:13px;color:var(--gold);font-weight:600;margin-bottom:12px}
+
+/* ---------- Price ---------- */
+.price-category{margin-bottom:48px}
+.price-category h3{padding-bottom:12px;border-bottom:2px solid var(--gold);margin-bottom:16px}
+.price-item{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--border);font-size:15px}
+.price-item .name{flex:1}
+.price-item .amount{font-weight:700;color:var(--navy);white-space:nowrap;padding-left:16px}
+
+/* ---------- Recruit ---------- */
+.recruit-card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:32px;margin-bottom:24px}
+.recruit-card h3{border-left:4px solid var(--gold);padding-left:12px;margin-bottom:16px}
+
+/* ---------- Menu Grid (Top) ---------- */
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:24px 0}
+.menu-item{display:flex;flex-direction:column;align-items:center;gap:8px;padding:20px 12px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);font-size:14px;font-weight:600;color:var(--navy);text-align:center;transition:.3s}
+.menu-item:hover{transform:translateY(-3px);box-shadow:0 6px 24px rgba(0,0,0,.1)}
+.menu-icon{width:48px;height:48px;background:var(--bg-cream);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px}
+
+/* ---------- Equipment ---------- */
+.equip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.equip-item{padding:20px;background:var(--white);border-radius:var(--radius);border:1px solid var(--border)}
+.equip-item h4{font-size:15px;margin-bottom:6px}
+.equip-item p{font-size:13px;color:var(--text-light);margin-bottom:0}
+
+/* ---------- Promise ---------- */
+.promise-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.promise-item{display:flex;gap:16px;align-items:flex-start;padding:20px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow)}
+.promise-icon{flex:0 0 40px;height:40px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-size:18px;font-weight:700}
+.promise-text h4{font-size:15px;margin-bottom:4px}
+.promise-text p{font-size:13px;color:var(--text-light);margin-bottom:0}
+
+/* ---------- Footer ---------- */
+.footer{background:var(--navy);color:rgba(255,255,255,.7);padding:48px 0 24px}
+.footer-inner{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:var(--max-w);margin:0 auto;padding:0 20px}
+.footer-info h3{color:var(--white);font-size:18px;margin-bottom:12px}
+.footer-info p{font-size:13px;line-height:2}
+.footer-nav{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.footer-nav a{font-size:13px;color:rgba(255,255,255,.6);transition:color .3s}
+.footer-nav a:hover{color:var(--gold-light)}
+.footer-bottom{text-align:center;margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12px}
+.footer-seo{font-size:11px;color:rgba(255,255,255,.35);max-width:800px;margin:12px auto 0;line-height:1.8}
+
+/* ---------- Responsive ---------- */
+@media(max-width:900px){
+  .card-grid--3{grid-template-columns:1fr 1fr}
+  .feature-box,.feature-box--reverse{flex-direction:column}
+  .feature-img{flex:none;width:100%;height:200px}
+  .staff-card{flex-direction:column}
+  .staff-photo{flex:none;width:100%;height:200px}
+  .footer-inner{grid-template-columns:1fr}
+  .menu-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:768px){
+  .section{padding:48px 0}
+  .hero{padding:60px 0 50px}
+  .hero h1{font-size:26px}
+  .section-title{font-size:22px}
+  h2{font-size:20px}
+  .page-hero{padding:40px 0 32px}
+  .page-hero .section-title{font-size:26px}
+  .nav-inner{display:none}
+  .mobile-menu-btn{display:block}
+  .nav.open .nav-inner{display:flex;flex-direction:column}
+  .card-grid--3,.card-grid--2{grid-template-columns:1fr}
+  .menu-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-buttons{flex-direction:column;align-items:center}
+  .header-info{display:none}
+  .promise-grid{grid-template-columns:1fr}
+}
+
+/* ---------- Commitment (5つのこだわり) ---------- */
+.commitment-list{counter-reset:commit}
+.commitment-item{display:flex;gap:24px;align-items:flex-start;margin-bottom:32px;padding:24px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);counter-increment:commit}
+.commitment-item::before{content:counter(commit);flex:0 0 44px;height:44px;background:var(--navy);color:var(--white);font-size:18px;font-weight:800;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.commitment-body h4{font-size:16px;margin-bottom:6px}
+.commitment-body p{font-size:14px;color:var(--text-light);margin-bottom:0}
+
+/* ---------- Two-col layout ---------- */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+@media(max-width:768px){.two-col{grid-template-columns:1fr}}
+
+/* ---------- Page Content ---------- */
+.page-content{padding:60px 0}
+.page-content h2{margin-top:48px;padding-bottom:12px;border-bottom:2px solid var(--gold)}
+.page-content h2:first-child{margin-top:0}
+.page-content h3{margin-top:32px}
+.page-content h4{margin-top:24px}
+
+/* ---------- Doctor Message ---------- */
+.doctor-msg{display:flex;gap:32px;align-items:flex-start;padding:32px;background:var(--bg-cream);border-radius:var(--radius);margin:32px 0}
+.doctor-msg-photo{flex:0 0 180px;height:220px;background:var(--white);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;color:var(--text-light);font-size:13px}
+.doctor-msg-text{flex:1}
+.doctor-msg-text h3{margin-top:0}
+@media(max-width:768px){.doctor-msg{flex-direction:column}.doctor-msg-photo{width:100%;height:180px}}
+
+/* ---------- Step flow ---------- */
+.step-flow{margin:24px 0}
+.step-item{display:flex;gap:16px;align-items:flex-start;margin-bottom:20px;position:relative;padding-left:48px}
+.step-item::before{content:attr(data-step);position:absolute;left:0;top:0;width:36px;height:36px;background:var(--navy);color:var(--white);font-size:13px;font-weight:700;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.step-item::after{content:'';position:absolute;left:17px;top:40px;width:2px;height:calc(100% - 16px);background:var(--border)}
+.step-item:last-child::after{display:none}
+.step-item h4{font-size:15px;margin-bottom:4px}
+.step-item p{font-size:14px;color:var(--text-light);margin-bottom:0}
+
+/* ---------- Photo & Image Helpers ---------- */
+.feature-img img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius)}
+.doctor-msg-photo img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius)}
